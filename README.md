@@ -98,7 +98,7 @@ pnpm db:migrate
 pnpm dev               # http://localhost:3000
 ```
 
-The maintainer's values live in Infisical (`.infisical.yaml` holds only the project ID): `infisical run --env=dev -- pnpm dev`, with no `.env.local`.
+The maintainer's values live in Infisical (`.infisical.yaml` holds only the project ID): `infisical run --env=dev -- pnpm dev`, with no `.env.local`. Run migrations the same way, `infisical run --env=dev -- pnpm db:migrate`; they change the hosted database set there, not the local one.
 
 ```bash
 pnpm lint
